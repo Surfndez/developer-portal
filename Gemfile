@@ -32,7 +32,7 @@ group :jekyll_plugins do
    gem 'jekyll-livereload'
    gem 'jekyll-avatar'
    gem 'jekyll-toc'
-   gem "webrick", "~> 1.7" #FC Added
+   gem "webrick", "~> 1.8" #FC Added
    gem "kramdown-parser-gfm" #FC Added
    gem "jekyll-sitemap" #FC Added 2021-04-22 1727
    gem 'rdiscount' #FC Added 2021-04-22 1743
